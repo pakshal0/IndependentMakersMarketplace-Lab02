@@ -99,6 +99,8 @@ sh mvnw test
 | 400, 404 and 409 | `invalidInputReturns400`, `missingRecordOrOwnerReturns404`, `duplicateEmailReturns409` |
 | Records survive a restart | `RestartPersistenceTest` |
 
+Result: 10 tests run, 0 failures (GitHub Actions, 23 December 2026).
+
 GitHub also runs these tests on every push. The results are in the Actions tab.
 
 For manual checks, import `postman/marketplace.postman_collection.json` into Postman and run the folders in order on a fresh database.
